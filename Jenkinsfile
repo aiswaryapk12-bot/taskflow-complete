@@ -9,7 +9,7 @@ pipeline {
         IMAGE_NAME = "taskflow"
         GITOPS_REPO_URL = "https://github.com/aiswaryapk12-bot/student-app-gitops.git"
         GITOPS_BRANCH = "main"
-        DOCKERHUB_CREDENTIALS_ID = "dockerhub-creds"
+        DOCKERHUB_CREDENTIALS_ID = "Dockerhub-creds"
         GITOPS_CREDENTIALS_ID = "gitops-repo-creds"
         TRIVY_SEVERITY = "CRITICAL"
     }
